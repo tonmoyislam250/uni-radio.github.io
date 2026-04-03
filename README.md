@@ -1,6 +1,6 @@
 # WebRadio2
 
-📻 Listen to radio stations from around the world. https://web-radio.github.io
+📻 Listen to radio stations from around the world. https://uni-radio.github.io
 
 <img src="https://github.com/web-radio/web-radio.github.io/assets/91561391/94880ee7-5c48-4772-a26a-4422c95cdb59" width="790" />
 <img src="https://github.com/web-radio/web-radio.github.io/assets/91561391/0ecd6ad9-4b1a-49f5-a263-ba5c29ac2300" width="270" />
